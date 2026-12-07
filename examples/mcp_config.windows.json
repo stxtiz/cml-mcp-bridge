@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "cisco-cml": {
+      "command": "C:\\Users\\TU_USUARIO\\cml-mcp-bridge\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\Users\\TU_USUARIO\\cml-mcp-bridge\\cml_mcp_bridge.py"
+      ]
+    }
+  }
+}

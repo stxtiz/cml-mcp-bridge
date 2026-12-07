@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "cisco-cml": {
+      "command": "/ruta/completa/a/cml-mcp-bridge/.venv/bin/python3",
+      "args": [
+        "/ruta/completa/a/cml-mcp-bridge/cml_mcp_bridge.py"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+# Secretos y configuracion local (NUNCA subir a GitHub)
+.env
+.env.*
+!.env.example
+mcp_config.json
+
+# Entorno virtual y caches de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Archivos de ejecucion local
+.cml-mcp.pid
+.server.state
+*.log
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
